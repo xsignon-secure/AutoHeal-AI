@@ -83,7 +83,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
     "@modelcontextprotocol/client": "^2.4.0",
-    "playwright-e2e-mcp": "0.16.2"
+    "playwright-e2e-mcp": "0.17.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
